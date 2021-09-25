@@ -1,4 +1,4 @@
-Welcome to the KQIV-TE-TBoR wiki!
+Welcome to the KQIV:TE:TBoR wiki!
 
 [Quality of Life Change Log](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Quality-of-Life-Changes)
 
