@@ -9,4 +9,4 @@
 
 Hints: 
 
-Roger has a special item that makes different things happen while in inventory (not the bridle). It it required to complete the secret ending.
+Roger has a special item (not the bridle) that makes different things happen while in Rosella's inventory. It's required to complete the secret ending.
