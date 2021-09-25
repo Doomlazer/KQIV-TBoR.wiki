@@ -8,7 +8,7 @@ From start, GO NORTH, GET RING, travel to Lolotte's Castle Cell, KISS ROGER, LOO
 
 
 
-## Sonny Bond's:
+## Sonny Bonds:
 
 Travel to the bridge, GET BALL, go north to the pond, THROW BALL, GET FROG, KISS FROG, go to the waterfall (with tooth in inventory) WEAR CROWN, enter Marie's house, TALK MAN, GET CASE.
 
