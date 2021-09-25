@@ -6,6 +6,7 @@
 
 [Secret Quest/Ending Walkthrough](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Mod-Secret-Ending-Walkthrough)
 
+[Alternate Puzzle Solutions and Skips](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Alternate-Puzzle-Solutions-and-Skips)
 
 Hints: 
 
