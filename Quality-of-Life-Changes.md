@@ -1,13 +1,13 @@
-Whale's tongue is trivial to climb.
+Whale's tongue is trivial to climb ([Stand-alone whale mod](https://github.com/Doomlazer/KQIV-Whale-Tongue-Accessability-Patch))
 
 KNOCK to get out of Lolotte's cell early (timer extended from 60 to 120 seconds. 
 
-Reduced shark attacks. 
+Reduced shark attack frequency. 
 
-Increased whale encounters. 
+Increased whale encounter frequency. 
 
-GET BALL instead of LOOK UNDER BRIDGE.
+Optionally GET BALL instead of LOOK UNDER BRIDGE.
 
-Troll attack chance per room reduced from 50% to 30%.
+Cave Troll chance per room reduced from 50% to 30%.
 
-Dwarf eating timer reduced from 60 to 20 seconds.
+Dwarf soup-eating timer reduced from 60 to 20 seconds.
