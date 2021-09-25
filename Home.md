@@ -2,7 +2,7 @@
 
 ## WARNING SPOILERS
 
-[Quality of Life Change Log](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Quality-of-Life-Changes)
+[Quality of Life Change list](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Quality-of-Life-Changes)
 
 [Secret Quest/Ending Walkthrough](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Mod-Secret-Ending-Walkthrough)
 
