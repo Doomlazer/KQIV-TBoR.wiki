@@ -7,7 +7,3 @@
 [Secret Quest/Ending Walkthrough](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Mod-Secret-Ending-Walkthrough)
 
 [Alternate Puzzle Solutions, Skips & Secrets](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Alternate-Puzzle-Solutions,,-Skips-and-Secrets)
-
-Hints: 
-
-Roger has a special item (not the bridle) that makes different things happen while in Rosella's inventory. It's required to complete the secret ending.
