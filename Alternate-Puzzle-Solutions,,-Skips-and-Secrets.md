@@ -22,3 +22,14 @@ Talking to Roger in Lolotte's cell offers the player Golden Bridle.
 Having both the Monolith Burger Decoder Ring and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items using TALK ROGER. [this feature is not fully tested]
 
 EAT FROG with Tooth in inventory will make it night unusually early.
+
+
+### Tooth in Inventory Differences:
+
+Entering the witches skull with the Tooth reveals the space bar.
+
+Organ plays World's-0-Wonder theme.
+
+Waterfall > Marie's house.
+
+Larry @ Genesta's room
