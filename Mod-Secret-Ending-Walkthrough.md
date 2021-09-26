@@ -1,4 +1,4 @@
-WARNING: SPOILERS
+# WARNING: SPOILERS
 
 # Shortest path to complete Mod ending as of v0.9.5:
 
