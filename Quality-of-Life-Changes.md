@@ -11,3 +11,5 @@ Optionally GET BALL instead of LOOK UNDER BRIDGE.
 Cave Troll chance per room reduced from 50% to 30%.
 
 Dwarf soup-eating timer reduced from 60 to 20 seconds.
+
+LIFT LATCH without the painting's approval.
