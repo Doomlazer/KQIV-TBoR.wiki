@@ -19,6 +19,6 @@ Alternate way to kill Sonny Bonds
 
 Talking to Roger in Lolotte's cell offers the player Golden Bridle.
 
-Having both the Monolith Burger Decoder Ring and the Tooth in Rosella's inventory when talking to Roger will allow the player to receive up to six inventory items using TALK ROGER. [this feature is not fully tested]
+Having both the Monolith Burger Decoder Ring and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items using TALK ROGER. [this feature is not fully tested]
 
 EAT FROG while the Tooth is in Rosella's inventory will make it night early. [this feature is not fully tested]
