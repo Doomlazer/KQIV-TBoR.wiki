@@ -22,7 +22,7 @@ With the Tooth in inventory travel to Genesta's room, KISS LARRY.
 
 ## Fisherman's Wife:
 
-Get the shovel from inside the haunted house. At anytime before giving the Fisherman's the diamond pouch, SHOW BREASTS while inside his shanty, leave and walk a few screens away, travel behind the Fisherman's shack and DIG GRAVE, GET SKULL. 
+GET SHOVEL from inside the haunted house. At anytime before giving the Fisherman's the diamond pouch, SHOW BREASTS while inside his shanty, leave and walk a few screens away, travel behind the Fisherman's shack and DIG GRAVE, GET SKULL. 
 
 
 
