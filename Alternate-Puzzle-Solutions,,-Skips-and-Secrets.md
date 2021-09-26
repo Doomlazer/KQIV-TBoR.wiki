@@ -24,7 +24,7 @@ Having both the Monolith Burger Decoder Ring and the Tooth in Rosella's inventor
 EAT FROG with Tooth in inventory will make it night unusually early.
 
 
-### Tooth in Inventory Differences:
+### TOOTH IN INVENTORY DIFFERENCES:
 
 Entering the witches skull with the Tooth reveals the space bar.
 
