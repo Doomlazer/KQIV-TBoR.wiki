@@ -30,4 +30,6 @@ GET SHOVEL from inside the haunted house. At anytime before giving the Fisherman
 
 Behind the kitchen in the Haunted House is a room with a pedestal (if you got the tooth), PUT TOOTH, walk to the pot in the room, PUT MONEY [IN POT], PUT LOVE, PUT DEATH, YELL SRP3, KILL SELF.
 
+The tooth must be in the pedestal to deposit items in the pot.
+
 How do you discover the phrase to yell? READ NOTE with the tooth and decoder in Rosella's inventory to display the decoded instructions. Without the tooth READ NOTE randomly displays two minor hints for the mod in addition to Sierra's ads.
