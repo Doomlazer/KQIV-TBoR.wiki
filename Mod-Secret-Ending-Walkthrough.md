@@ -12,6 +12,8 @@ From start, GO NORTH, GET RING, travel to Lolotte's Castle Cell, KISS ROGER, LOO
 
 Travel to the bridge, GET BALL, go north to the pond, THROW BALL, GET FROG, KISS FROG, go to the waterfall, with tooth in inventory WEAR CROWN, enter Marie's house, TALK MAN, GET CASE.
 
+How do you discover what to yell? READ NOTE with the tooth and decoder in Rosella's inventory to display the decoded instructions.
+
 
 
 ## Larry Laffer: 
