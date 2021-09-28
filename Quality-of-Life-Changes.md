@@ -1,4 +1,6 @@
-Whale's tongue is trivial to climb ([Stand-alone whale mod](https://github.com/Doomlazer/KQIV-Whale-Tongue-Accessability-Patch))
+Whale's tongue is trivial to climb. 
+
+No longer possible to unintentionally fall to your death.
 
 KNOCK to get out of Lolotte's cell early (timer extended from 60 to 120 seconds. 
 
@@ -13,3 +15,4 @@ Cave Troll chance per room reduced from 50% to 30%.
 Dwarf soup-eating timer reduced from 60 to 20 seconds.
 
 LIFT LATCH without the painting's approval.
+
