@@ -14,6 +14,9 @@ Minstrel - Gives lute
 
 Alternate way to kill Sonny Bonds
 
+### OPEN SESAME
+
+Opens the secret door in the haunter house from anywhere in the room.
 
 ### SKIPS:
 
