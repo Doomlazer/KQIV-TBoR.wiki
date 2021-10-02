@@ -23,4 +23,4 @@ PLAY organ with tooth in inventory.
 
 You can eat the frog prince to get the small crown.
 
-You can call the skeletons James in both cells, which was possible only in the AGI version.
+You can call the skeleton James in both cell versions, which was possible only in the AGI release.
