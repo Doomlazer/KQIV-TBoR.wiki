@@ -21,7 +21,7 @@ Special thanks to Kawa for the font & sq1window fix, and to the extremely knoled
 
 PLAY organ with tooth in inventory.
 
-You can eat the frog prince to get the small crown.
+You can eat the frog prince to get the small crown, eating him with the tooth in inventory causes it to become night prematurely.
 
 You can call the skeleton JAMES in both cell versions, which was possible in original AGI release.
 
