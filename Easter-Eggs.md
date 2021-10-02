@@ -23,6 +23,6 @@ PLAY organ with tooth in inventory.
 
 You can eat the frog prince to get the small crown.
 
-You can call the skeleton James in both cell versions, which was possible only in the AGI release.
+You can call the skeleton JAMES in both cell versions, which was possible in original AGI release.
 
 OPEN SEASAME will open the secret door in the haunted house from anywhere in the room.
