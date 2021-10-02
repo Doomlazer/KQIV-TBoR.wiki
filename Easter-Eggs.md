@@ -20,3 +20,7 @@ Special thanks to Kawa for the font & sq1window fix, and to the extremely knoled
 ## new TBoR Easter Eggs
 
 PLAY organ with tooth in inventory.
+
+You can eat the frog prince to get the small crown.
+
+You can call the skeletons James in both cells, which was possible only in the AGI version.
