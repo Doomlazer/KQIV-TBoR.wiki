@@ -1,6 +1,5 @@
-# KQ4SCI AGI Egg Port
- 
-### Three eggs from the AGI version of KQIV ported to the more common SCI version:
+
+### KQIV:TE:TBoR includes my standalone AGI easter egg port
 
 ### EGGS
 
