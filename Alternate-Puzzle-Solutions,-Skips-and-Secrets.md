@@ -26,6 +26,7 @@ Having both the Monolith Burger Decoder Ring and the Tooth in Rosella's inventor
 
 EAT FROG with Tooth in inventory will make it night unusually early.
 
+The Ogre's house can be done at anytime, including night time.
 
 ### TOOTH IN INVENTORY DIFFERENCES:
 
