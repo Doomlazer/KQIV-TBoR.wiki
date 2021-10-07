@@ -17,9 +17,7 @@ This patch allows you to OPEN DOOR from the hallway and enter an AGI version of 
 
 ### BEAM ME
 
-Type BEAM ME in the hallway outside Lolotte's cell during the final castle sequence.
-
-Special thanks to Kawa for the font & sq1window fix, and to the extremely knoledgeable sciprogramming.com community. Developed using SCICompanion.com and other tools. 
+Type BEAM ME in the hallway outside Lolotte's cell during the final castle sequence. The warps you to a room with some developers.
 
 ## new TBoR Easter Eggs
 
