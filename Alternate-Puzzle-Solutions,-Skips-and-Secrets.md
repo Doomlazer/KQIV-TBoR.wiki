@@ -34,10 +34,10 @@ The Ogre's house can be done at anytime, including night time.
 
 ### TOOTH IN INVENTORY DIFFERENCES:
 
-Entering the witches skull with the Tooth reveals the space bar.
-
 Organ plays World's-0-Wonder theme.
 
-Waterfall > Marie's house.
+Waterfall >> Marie's house.
+
+Witch's Skull >> SQ1 Bar (WIP)
 
 Larry @ Genesta's room
