@@ -1,3 +1,7 @@
+### Expanded Night
+
+Several thing which were impossible to do at night can now be done at any time. Genesta's island, Orge's house, Dwarves house & Mine, Haunted Mansion can be entered at night (HH without the scarab). This accommodates more sequence breaks. 
+
 ### EAT FROG:
 
 Eat the frog prince instead of KISS FROG or GET CROWN
