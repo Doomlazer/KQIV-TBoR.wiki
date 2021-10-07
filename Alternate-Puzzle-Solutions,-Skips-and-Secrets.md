@@ -22,7 +22,7 @@ Opens the secret door in the haunter house from anywhere in the room.
 
 Talking to Roger in Lolotte's cell offers the player Golden Bridle.
 
-Having both the Monolith Burger Decoder Ring and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items using TALK ROGER. [this feature is not fully tested]
+Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items using TALK ROGER. [this feature is not fully tested]
 
 EAT FROG with Tooth in inventory will make it night unusually early.
 
