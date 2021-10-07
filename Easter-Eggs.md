@@ -19,7 +19,7 @@ This patch allows you to OPEN DOOR from the hallway and enter an AGI version of 
 
 Type BEAM ME in the hallway outside Lolotte's cell during the final castle sequence. The warps you to a room with some developers.
 
-## new TBoR Easter Eggs
+## New TBoR Easter Eggs
 
 PLAY organ with tooth in inventory.
 
