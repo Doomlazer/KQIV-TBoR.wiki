@@ -38,6 +38,8 @@ Organ plays World's-0-Wonder theme.
 
 Waterfall >> Marie's house.
 
-Witch's Skull >> SQ1 Bar (WIP)
+Witch's Skull >> SQ1 Bar (WIP).
 
-Larry @ Genesta's room
+Larry @ Genesta's room.
+
+Rosella quotes the Maude theme song when mounting the unicorn.
