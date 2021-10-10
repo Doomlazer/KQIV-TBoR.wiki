@@ -13,6 +13,7 @@ Fisherman - Gives fishing pole
 
 Minstrel - Gives lute
 
+Dwarves - Hurry up soup eating
 
 ### SHOOT SONNY BOW:
 
