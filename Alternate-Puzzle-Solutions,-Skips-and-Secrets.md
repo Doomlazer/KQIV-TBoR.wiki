@@ -45,4 +45,6 @@ Larry @ Genesta's room.
 
 Rosella quotes the Maude theme song when mounting the unicorn.
 
-Shark plays Jaws theme from KQ4SCI Floppy version
+Shark plays Jaws theme from KQ4SCI Floppy version.
+
+Most of the main over world backgrounds are replaced by their floppy disc counterpart.
