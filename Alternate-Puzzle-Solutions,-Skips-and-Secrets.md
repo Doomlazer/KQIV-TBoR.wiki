@@ -15,9 +15,11 @@ Minstrel - Gives lute
 
 Dwarves - Hurry up soup eating
 
-### SHOOT SONNY BOW:
+### SHOOT BOW:
 
 Alternate way to kill Sonny Bonds
+
+Kills the Cave Troll, but forces a new "bad" ending when giving the talisman to Genesta.
 
 ### OPEN SESAME:
 
