@@ -25,17 +25,15 @@ Kills the Cave Troll, but forces a new "bad" ending when giving the talisman to 
 
 ### OPEN SESAME:
 
-Opens the secret door in the haunter house from anywhere in the room.
+Opens the secret door in the haunted house from anywhere in the room.
 
 ### SKIPS:
 
 Talking to Roger in Lolotte's cell offers the player Golden Bridle.
 
-Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items using TALK ROGER. [this feature is not fully tested]
+Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items from TALK ROGER. [these skips are not fully tested yet].
 
 EAT FROG with Tooth in inventory will make it night unusually early.
-
-The Ogre's house can be done at anytime, including night time.
 
 ### TOOTH IN INVENTORY DIFFERENCES:
 
@@ -51,4 +49,4 @@ Rosella quotes the Maude theme song when mounting the unicorn.
 
 Shark plays Jaws theme from KQ4SCI Floppy version.
 
-Most of the main over world backgrounds are replaced by their floppy disc counterpart.
+Most of the main over world backgrounds are replaced by their floppy disk counterpart.
