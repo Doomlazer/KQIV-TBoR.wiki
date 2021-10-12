@@ -17,7 +17,9 @@ Dwarves - Hurry up soup eating
 
 ### SHOOT BOW:
 
-Alternate way to kill Sonny Bonds
+More arrows can be purchased from the bartender (@ witch cave w/ tooth) for 200 score points each.
+
+Alternate way to kill Sonny Bonds.
 
 Kills the Cave Troll, but forces a new "bad" ending when giving the talisman to Genesta.
 
