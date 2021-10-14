@@ -1,6 +1,6 @@
 # WARNING: SPOILERS
 
-# Shortest path to complete Mod ending as of v0.9.5:
+# Shortest path to complete Mod ending as of v0.9.8:
 
 ## Intro/Get tooth:
 
@@ -16,8 +16,7 @@ Travel to the bridge, GET BALL, go north to the pond, THROW BALL, GET FROG, KISS
 
 ## Larry Laffer: 
 
-With the Tooth in inventory travel to Genesta's room, KISS LARRY.
-
+Go to the western bedroom upstairs in the haunted house. Stand next to the small purple square on the floor by the green bed. GET CONDOM. With the Tooth in inventory, travel to Genesta's room, GIVE CONDOM. KISS LARRY.
 
 
 ## Fisherman's Wife:
