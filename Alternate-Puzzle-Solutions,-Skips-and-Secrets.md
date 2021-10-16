@@ -50,3 +50,5 @@ Rosella quotes the Maude theme song when mounting the unicorn.
 Shark plays Jaws theme from KQ4SCI Floppy version.
 
 Most of the main over world backgrounds are replaced by their floppy disk counterpart.
+
+One in five chance Cedric replaces the crow flying overhead in the forest region.
