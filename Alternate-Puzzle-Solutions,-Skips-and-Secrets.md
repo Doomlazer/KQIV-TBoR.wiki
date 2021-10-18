@@ -15,6 +15,8 @@ Minstrel - Gives lute
 
 Dwarves - Hurry up soup eating
 
+Three Witches - Briefly argue.
+
 ### SHOOT BOW:
 
 More arrows can be purchased from the bartender (@ witch cave w/ tooth) for 200 score points each.
