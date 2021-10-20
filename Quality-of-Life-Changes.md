@@ -4,6 +4,8 @@ Most stairs will no longer kill you.
 
 KNOCK to get out of Lolotte's cell early (timer extended from 60 to 120 seconds. 
 
+KNOCK while in the Ogre's closet to force him home early.
+
 SHOW BREASTS to the dwarves to skip the 60 seconds of soup eating.
 
 Reduced shark attack frequency. 
