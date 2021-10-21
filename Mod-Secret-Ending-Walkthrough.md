@@ -1,6 +1,6 @@
 # WARNING: SPOILERS
 
-# Shortest path to complete Mod ending as of v0.9.8:
+# Shortest path to complete Mod ending as of v0.9.9 (not yet tagged):
 
 ## Intro/Get tooth:
 
