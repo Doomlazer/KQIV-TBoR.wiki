@@ -16,7 +16,7 @@ Travel to the bridge, GET BALL, go north to the pond, THROW BALL, GET FROG, KISS
 
 ## Larry Laffer: 
 
-At the start of each game RNG places the condom to be found in two bedrooms. When picked up in one room, it disappears from the other. The three possible locations are: [Fisherman's shack, Haunted House master bedroom], [Dwarves' bedroom, Lolotte's bedroom], [Ogre bedroom, Edgar's bedroom]. Locate and GET CONDOM.
+At the start of each game Random() places the condom to be found in two bedrooms. When picked up in one room, it disappears from the other. The three possible locations are: [Fisherman's shack, Haunted House master bedroom], [Dwarves' bedroom, Lolotte's bedroom], [Ogre bedroom, Edgar's bedroom]. Locate and GET CONDOM.
 
 With the Tooth in inventory, travel to Genesta's room, GIVE CONDOM. KISS LARRY.
 
