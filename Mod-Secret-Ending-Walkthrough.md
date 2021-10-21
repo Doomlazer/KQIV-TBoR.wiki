@@ -16,7 +16,9 @@ Travel to the bridge, GET BALL, go north to the pond, THROW BALL, GET FROG, KISS
 
 ## Larry Laffer: 
 
-Go to the western bedroom upstairs in the haunted house. Stand next to the small purple square on the floor by the green bed. GET CONDOM. With the Tooth in inventory, travel to Genesta's room, GIVE CONDOM. KISS LARRY.
+At the start of each game RNG places the condom to be found in two bedrooms. When picked up in one room, it disappears from the other. The three possible locations are: [Fisherman's shack, Haunted House master bedroom], [Dwarves' bedroom, Lolotte's bedroom], [Ogre bedroom, Edgar's bedroom]. Locate and GET CONDOM.
+
+With the Tooth in inventory, travel to Genesta's room, GIVE CONDOM. KISS LARRY.
 
 
 ## Fisherman's Wife:
