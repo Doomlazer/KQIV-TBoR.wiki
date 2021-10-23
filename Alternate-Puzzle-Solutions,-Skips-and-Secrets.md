@@ -55,4 +55,18 @@ Most of the main over world backgrounds are replaced by their floppy disk counte
 
 One in five chance Cedric replaces the crow flying overhead in the forest region.
 
-Fishing from the pier without bait has a random chance to catch&release fish for score points. (fish: red, gold, [more 2b added])
+Fishing from the pier without bait has a random chance to catch & release fish for score points. 
+
+Fish:
+
+Boot or 'Not Biting': 0 points, chance: 10%
+
+Red Snapper: 5 points, chance: 40%
+
+Slightly different color Red Snapper: 10 points, chance: 20%
+
+Orange Snapper: 69 points, chance: 10%
+
+Rainbow Fish: 239 points, chance: 9% 
+
+Golden Fish: 1,000 points, chance: 1%
