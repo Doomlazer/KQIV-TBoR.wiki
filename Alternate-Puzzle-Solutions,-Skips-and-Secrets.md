@@ -54,3 +54,5 @@ Shark plays Jaws theme from KQ4SCI Floppy version.
 Most of the main over world backgrounds are replaced by their floppy disk counterpart.
 
 One in five chance Cedric replaces the crow flying overhead in the forest region.
+
+Fishing from the pier without baiting has a random chance to catch&release fish for score points. (fish: red, gold, [more 2b added])
