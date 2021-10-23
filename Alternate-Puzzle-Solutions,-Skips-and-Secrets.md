@@ -67,6 +67,6 @@ Slightly different color Red Snapper: 10 points, chance: 20%
 
 Orange Snapper: 69 points, chance: 10%
 
-Rainbow Fish: 239 points, chance: 9% 
+Rainbow Fish: 239 points, chance: 7% 
 
-Golden Fish: 1,000 points, chance: 1%
+Golden Fish: 1,000 points, chance: 3%
