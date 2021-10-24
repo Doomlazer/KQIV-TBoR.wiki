@@ -71,4 +71,4 @@ Rainbow Fish: 239 points, chance: 7%
 
 Golden Fish: 1,000 points, chance: 6%
 
-Mystery box: chance 4%, prize pool: [frog, toy horse, medal, locket, gold coins, baby rattle] 
+Mystery box: chance 4%, prize pool: [frog, toy horse, medal, locket, gold coins, baby rattle, 200-2000 random points] 
