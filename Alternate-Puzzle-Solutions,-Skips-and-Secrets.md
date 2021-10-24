@@ -59,7 +59,7 @@ Fishing from the pier without bait has a random chance to catch & release fish f
 
 ### Fish:
 
-Boot or 'Not Biting': 0 points, chance: 10%
+Boot or 'Not Biting': 0 points, chance: 10% (50% if Dead Fish inv. item hasn't been caught.)
 
 Red Snapper: 5 points, chance: 40%
 
@@ -69,4 +69,6 @@ Orange Snapper: 69 points, chance: 10%
 
 Rainbow Fish: 239 points, chance: 7% 
 
-Golden Fish: 1,000 points, chance: 3%
+Golden Fish: 1,000 points, chance: 6%
+
+Mystery box: chance 4%, prize pool: [frog, toy horse, medal, locket, gold coins, baby rattle] 
