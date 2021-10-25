@@ -21,9 +21,7 @@ Type BEAM ME in the hallway outside Lolotte's cell during the final castle seque
 
 ## New TBoR Easter Eggs
 
-PLAY organ with tooth in inventory.
-
-You can eat the frog prince to get the small crown, eating him with the tooth in inventory causes it to become night prematurely.
+Occasionally in the forest region, Cedric will replace Lolotte's raven. There is an even smaller chance Cedric will be carrying King Graham's head.
 
 OPEN SEASAME will open the secret door in the haunted house from anywhere in the room.
 
