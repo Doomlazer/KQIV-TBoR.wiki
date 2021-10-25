@@ -1,4 +1,4 @@
-# Welcome to the KQIV:TE:TBoR wiki!
+# Welcome to the KQIV:TBoR wiki!
 
 ## WARNING SPOILERS
 
