@@ -57,6 +57,8 @@ One in five chance Cedric replaces the crow flying overhead in the forest region
 
 Fishing from the pier without bait has a random chance to catch & release fish for score points. 
 
+Rosella can optionally walk to the castle on her own by choosing 'Kill Goons'.
+
 ### Fish:
 
 Boot or 'Not Biting': 0 points, chance: 10% (50% if Dead Fish inv. item hasn't been caught.)
