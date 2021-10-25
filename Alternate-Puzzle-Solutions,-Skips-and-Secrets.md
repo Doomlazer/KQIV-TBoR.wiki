@@ -55,9 +55,9 @@ Most of the main over world backgrounds are replaced by their floppy disk counte
 
 One in five chance Cedric replaces the crow flying overhead in the forest region.
 
-Fishing from the pier without bait has a random chance to catch & release fish for score points/items. 
-
 Rosella can optionally walk to the castle on her own by choosing 'Kill Goons'.
+
+Fishing from the pier without bait has a random chance to catch & release fish for score points/items. 
 
 ### Fish:
 
