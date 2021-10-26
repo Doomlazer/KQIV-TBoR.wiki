@@ -37,6 +37,8 @@ Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in R
 
 EAT FROG with Tooth in inventory will make it night unusually early.
 
+A Hairpin can be found in Marie's kitchen. This can be used to unlock Lolotte's bedroom door.
+
 ### TOOTH IN INVENTORY DIFFERENCES:
 
 Organ plays World's-0-Wonder theme.
