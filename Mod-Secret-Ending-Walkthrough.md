@@ -29,7 +29,7 @@ GET SHOVEL from inside the haunted house. At anytime before giving the Fisherman
 
 ## END GAME: 
 
-Behind the kitchen in the Haunted House is a room with a pedestal (if you got the tooth), PUT TOOTH, walk to the pot in the room, PUT MONEY [IN POT], PUT LOVE, PUT DEATH, YELL SRP3, KILL SELF.
+Behind the kitchen in the Haunted House is a room with a pedestal (if you have the tooth), PUT TOOTH, walk to the pot in the room, PUT MONEY [IN POT], PUT LOVE, PUT DEATH, YELL SRP3, KILL SELF.
 
 The tooth must be in the pedestal to deposit items in the pot.
 
