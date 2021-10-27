@@ -1,6 +1,6 @@
 Whale's tongue is trivial to climb. 
 
-Most stairs will no longer kill you.
+Most stairs will no longer kill you. You can still die from the ocean cliff and in the organ room if approaching the steps from the right-hand side.
 
 KNOCK to get out of Lolotte's cell early (timer extended from 60 to 120 seconds. 
 
