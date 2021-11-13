@@ -77,6 +77,14 @@ Golden Fish: 1,000 points, chance: 6%
 
 Mystery box: chance 4%, prize pool: [frog, toy horse, medal, locket, gold coins, baby rattle, 200-2000 random points] - If the player already has the randomly selected prize, points are awarded instead.
 
+### CONDOM:
+
+At the start of each game a number between 1 and 3 is randomly chosen which places the condom in two different bedrooms. When picked up in one room, it disappears from the other. The three possible locations are: [Fisherman's shack, Haunted House master bedroom], [Dwarves' bedroom, Lolotte's bedroom], [Ogre bedroom, Edgar's bedroom]
+
+### HAIRPIN:
+
+If it hasn't been picked up yet the hairpin will be noticed under Genesta's bed during Larry's sequence. It can also be found under the haunted house bed. It allows Rosella to unlock the door in Genesta's castle with the computer. It also allows her to open Lolotte's bedroom door early.
+
 ### COMPUTER PASSWORDS:
 
 Surveillance: secret
