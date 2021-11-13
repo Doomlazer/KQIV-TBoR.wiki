@@ -61,7 +61,7 @@ Rosella can optionally walk to the castle on her own by choosing 'Kill Goons'.
 
 Fishing from the pier without bait has a random chance to catch & release fish for score points/items. 
 
-### Fish:
+### FISH:
 
 Boot or 'Not Biting': 0 points, chance: 10% (50% if Dead Fish inv. item hasn't been caught.)
 
@@ -77,7 +77,7 @@ Golden Fish: 1,000 points, chance: 6%
 
 Mystery box: chance 4%, prize pool: [frog, toy horse, medal, locket, gold coins, baby rattle, 200-2000 random points] - If the player already has the randomly selected prize, points are awarded instead.
 
-### Computer Passwords
+### COMPUTER PASSWORDS:
 
 Surveillance: secret
 
