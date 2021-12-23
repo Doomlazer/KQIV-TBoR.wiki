@@ -37,11 +37,11 @@ Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in R
 
 EAT FROG with Tooth in inventory will make it night unusually early.
 
-A Hairpin can be found in Marie's kitchen. This can be used to unlock Lolotte's bedroom door.
+A Hairpin can be found under Genesta's bed and under the bed in the haunted house. This can be used to unlock Lolotte's bedroom door.
 
 ### TOOTH IN INVENTORY DIFFERENCES:
 
-Organ plays World's-0-Wonder theme.
+Organ plays World's-O-Wonder theme.
 
 Waterfall >> Marie's house.
 
@@ -53,9 +53,9 @@ Rosella quotes the Maude theme song when mounting the unicorn.
 
 Shark plays Jaws theme from KQ4SCI Floppy version.
 
-Most of the main over world backgrounds are replaced by their floppy disk counterpart.
+Most of the main overworld backgrounds are replaced by their floppy disk counterpart.
 
-One in five chance Cedric replaces the crow flying overhead in the forest region.
+One in five chance Cedric replaces the crow flying overhead in the Forest Region.
 
 Rosella can optionally walk to the castle on her own by choosing 'Kill Goons'.
 
