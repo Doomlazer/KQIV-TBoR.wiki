@@ -25,4 +25,4 @@ Occasionally in the forest region, Cedric will replace Lolotte's raven. There is
 
 OPEN SEASAME will open the secret door in the haunted house from anywhere in the room.
 
-Type GRITHER (reference to the Tales from the Darkside episode Seasons of Belief) in the dwarves' kitchen. SAVE FIRST!
+Type GRITHER in the dwarves' kitchen. SAVE FIRST! Reference to the Tales from the Darkside episode Seasons of Belief.
