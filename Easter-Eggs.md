@@ -9,11 +9,13 @@ Typing PIRATE at the copy protection prompt displays one of two random images, p
 
 ### RAP KQ
 
-During the end game sequence returning to the cell and typing RAP KQ in the center of the room will make Rosella brakedance to some complaints by the developers about 'berta. Notice with this patch the first visit to the cell has SCI graphics. Normally, during the SCI endgame, when opening the door you get the following message barring you from entering the room: 
+During the end game sequence return to the cell and type RAP KQ in the center of the room to make Rosella breakdance to some complaints by the developers about Roberta. 
+
+Notice that, with this patch, the The cell now has two different versions, the normal SCI and the AGI for the easter egg. Normally, if you try going back to the cell during the final act you get the following message barring you from entering the room: 
 
 <code>You wouldn't really want to visit your old cell, would you?</code>
 
-This patch allows you to OPEN DOOR from the hallway and enter an AGI version of the cell with the slightly different text messages from KQ4AGI. It copies Rosella's brakedancing animations from there as well.
+But now you can OPEN DOOR to re-enter Lolotte's torture chamber as needed.
 
 ### BEAM ME
 
