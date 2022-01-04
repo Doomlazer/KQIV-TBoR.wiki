@@ -1,5 +1,5 @@
 
-KQIV:TE:TBoR includes my standalone AGI easter egg port available here: https://github.com/Doomlazer/KQ4SCI-AGI-Egg-Port
+KQIV:TBoR includes my standalone AGI easter egg port available here: https://github.com/Doomlazer/KQ4SCI-AGI-Egg-Port
 
 ## EGGS
 
