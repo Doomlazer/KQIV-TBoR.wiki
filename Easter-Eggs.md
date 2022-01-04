@@ -21,7 +21,7 @@ Type BEAM ME in the hallway outside Lolotte's cell during the final castle seque
 
 ## New TBoR Easter Eggs
 
-Occasionally in the forest region, Cedric will replace Lolotte's raven. There is an even smaller chance Cedric will be carrying King Graham's head.
+Occasionally in the forest region, Cedric will replace Lolotte's raven. There is an even smaller chance Cedric will be carrying King Graham's head. Rosella can LOOK and TALK to Cedric while he's on-screen. 
 
 OPEN SEASAME will open the secret door in the haunted house from anywhere in the room.
 
