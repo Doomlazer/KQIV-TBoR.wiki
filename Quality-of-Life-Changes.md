@@ -18,3 +18,5 @@ Cave Troll chance per room reduced from 50% to 30%.
 
 LIFT LATCH without the painting's approval.
 
+After riding the dolphin, it only waits for 2 seconds instead of 4 before Rosella regains control.
+
