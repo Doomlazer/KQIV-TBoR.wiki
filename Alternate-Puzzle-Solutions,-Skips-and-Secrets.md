@@ -87,6 +87,8 @@ If it hasn't been picked up yet the hairpin will be noticed under Genesta's bed 
 
 ### COMPUTER PASSWORDS:
 
+Two of the computer passwords can be found on the goon's desk in Genesta's castle. The third password must be infered by reading data on the computer which reveals that Genesta briefly had a thing for Geoff, one of Lolotte's henchmen.
+
 Surveillance: secret
 
 Genesta: geoff
