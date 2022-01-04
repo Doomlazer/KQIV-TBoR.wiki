@@ -1,6 +1,6 @@
 # Welcome to the KQIV:TBoR wiki!
 
-## WARNING SPOILERS
+## WARNING: SPOILERS
 
 [Secret Quest/Ending Walkthrough](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Mod-Secret-Ending-Walkthrough)
 
