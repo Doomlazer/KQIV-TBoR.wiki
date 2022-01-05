@@ -25,6 +25,6 @@ Type BEAM ME in the hallway outside Lolotte's cell during the final castle seque
 
 Occasionally in the forest region Cedric will replace Lolotte's raven flying overhead. There is an even smaller chance Cedric will be carrying King Graham's head. Rosella can LOOK and TALK to Cedric while he's on-screen. 
 
-OPEN SEASAME will open the secret door in the haunted house from anywhere in the room.
+OPEN SEASAME will open the secret door in the haunted house from anywhere in the room (Req. tooth in Inv.).
 
 Type GRITHER in the dwarves' kitchen. SAVE FIRST! Reference to the Tales from the Darkside episode Seasons of Belief.
