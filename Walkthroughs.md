@@ -1,6 +1,8 @@
 # WARNING: SPOILERS
 
-# Shortest path to complete Mod ending as of 1/04/22:
+# Mod Secret Ending Walkthrough
+
+Shortest path to complete the hidden Mod ending:
 
 ## Intro/Get tooth:
 
@@ -36,3 +38,10 @@ Behind the kitchen in the Haunted House is a room with a pedestal (if you have t
 The tooth must be in the pedestal to deposit items in the pot.
 
 How do you discover the phrase to yell? READ NOTE with the tooth and decoder in Rosella's inventory to display the decoded instructions. Without the tooth READ NOTE randomly displays two minor hints for the mod in addition to Sierra's ads.
+
+
+# Normal Ending Walkthrough
+
+Shortest path to complete the normal ending:
+
+Get cupid's bow, go to the haunted house and look under the bed to get the hairpin. Get Roger's tooth and return to the castle. Pick the lock on lolotte's door and kill her with the bow. Optionally get the fruit then deliver the talisman to Genesta.
