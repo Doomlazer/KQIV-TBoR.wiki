@@ -1,6 +1,6 @@
 # WARNING: SPOILERS
 
-# Mod Secret Ending Walkthrough
+# Mod quest line Walkthrough
 
 Shortest path to complete the hidden Mod ending:
 
