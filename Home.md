@@ -2,7 +2,7 @@
 
 ## WARNING: SPOILERS
 
-[Secret Quest/Ending Walkthrough](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Mod-Secret-Ending-Walkthrough)
+[Mod quest line Walkthrough](https://github.com/Doomlazer/KQIV-TBoR/wiki/Walkthroughs)
 
 [Alternate Puzzle Solutions, Skips & Secrets](https://github.com/Doomlazer/KQIV-TE-TBoR/wiki/Alternate-Puzzle-Solutions,-Skips-and-Secrets)
 
