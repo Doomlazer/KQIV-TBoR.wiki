@@ -4,7 +4,7 @@ Several puzzles which were impossible to do at night can now be done at any time
 
 ### EAT FROG:
 
-Eat the frog prince instead of KISS FROG or GET CROWN
+Eat the frog prince instead of KISS FROG or GET CROWN (Early night w/ tooth)
 
 
 ### SHOW BREASTS:
