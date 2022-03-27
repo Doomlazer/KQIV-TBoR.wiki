@@ -4,16 +4,16 @@ Several puzzles which were impossible to do at night can now be done at any time
 
 ### EAT FROG:
 
-Eat the frog prince instead of KISS FROG or GET CROWN (Early night w/ tooth)
+Eat the frog prince instead of the more traditional KISS FROG or GET CROWN. (Early night w/ tooth)
 
 
 ### SHOW BREASTS:
 
-Fisherman - Gives fishing pole
+Fisherman - Gives fishing pole.
 
-Minstrel - Gives lute
+Minstrel - Gives lute.
 
-Dwarves - Hurry up soup eating
+Dwarves - Hurry up soup eating.
 
 Three Witches - Briefly argue.
 
@@ -25,6 +25,8 @@ Alternate way to kill Sonny Bonds.
 
 Kills the Cave Troll, but forces a new "bad" ending when giving the talisman to Genesta.
 
+The Ogre's wife can be shot in her kitchen for points.
+
 ### OPEN SESAME:
 
 Opens the secret door in the haunted house from anywhere in the room.
@@ -33,7 +35,7 @@ Opens the secret door in the haunted house from anywhere in the room.
 
 Talking to Roger in Lolotte's cell offers the player Golden Bridle.
 
-Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items from TALK ROGER. [these skips are not fully tested yet].
+Having the Monolith Burger Decoder Ring, the peacock feather, and the Tooth in Rosella's inventory will allow the player to receive up to six inventory items from TALK ROGER.
 
 EAT FROG with Tooth in inventory will make it night unusually early.
 
@@ -47,13 +49,11 @@ Waterfall >> Marie's house.
 
 Witch's Skull >> SQ1 Bar (WIP).
 
-Larry @ Genesta's room.
+Larry @ Genesta's bedroom.
 
 Rosella quotes the Maude theme song when mounting the unicorn.
 
-Shark plays Jaws theme from KQ4SCI Floppy version.
-
-Most of the main overworld backgrounds are replaced by their floppy disk counterpart.
+Most of the main overworld backgrounds are replaced by their floppy disk counterparts.
 
 One in five chance Cedric replaces the crow flying overhead in the Forest Region.
 
