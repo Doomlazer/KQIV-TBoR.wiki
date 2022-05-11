@@ -61,7 +61,7 @@ Rosella can optionally walk to the castle on her own by choosing 'Kill Goons'.
 
 Fishing from the pier without bait has a random chance to catch & release fish for score points/items. 
 
-### FISH:
+### FISHING MINI GAME:
 
 *Catch the 'dead fish' inventory item first for best results. 
 
