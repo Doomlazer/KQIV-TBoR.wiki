@@ -63,7 +63,7 @@ Fishing from the pier without bait has a random chance to catch & release fish f
 
 ### FISHING MINI GAME:
 
-*Catch the 'dead fish' inventory item first for best results. 
+*Requires 'Tooth' in Inventory. Catch the 'dead fish' inventory item with the worm first for best results. 
 
 Boot or 'Not Biting': 0 points, chance: 10% (50% if Dead Fish inv. item hasn't been caught.)
 
