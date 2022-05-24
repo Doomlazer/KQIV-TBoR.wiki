@@ -47,7 +47,7 @@ Organ plays World's-O-Wonder theme.
 
 Waterfall >> Marie's house.
 
-Witch's Skull >> SQ1 Bar (WIP).
+Witch's Skull >> SQ1 Bar.
 
 Larry @ Genesta's bedroom.
 
@@ -59,7 +59,7 @@ One in five chance Cedric replaces the crow flying overhead in the Forest Region
 
 Rosella can optionally walk to the castle on her own by choosing 'Kill Goons'.
 
-Fishing from the pier without bait has a random chance to catch & release fish for score points/items. 
+Fishing from the pier has a random chance to catch & release fish for score points & inv. items. 
 
 ### FISHING MINI GAME:
 
