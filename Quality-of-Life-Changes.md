@@ -2,9 +2,9 @@ Whale's tongue is trivial to climb.
 
 Most stairs will no longer kill you. You can still die from the ocean cliff and in the organ room if approaching the steps from the right-hand side.
 
-KNOCK to get out of Lolotte's cell early (timer extended from 60 to 120 seconds. 
+Type KNOCK to get out of Lolotte's cell early (timer extended from 60 to 120 seconds. 
 
-KNOCK while in the Ogre's closet to force him home early.
+Type KNOCK while in the Ogre's closet to force him home early.
 
 SHOW BREASTS to the dwarves to skip the 60 seconds of soup eating.
 
