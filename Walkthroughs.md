@@ -6,13 +6,13 @@ Shortest path to complete the hidden Mod ending:
 
 ## Intro/Get Tooth:
 
-From start, GO NORTH, GET RING, travel to Lolotte's Castle Cell, KISS ROGER, LOOK HOLE (optional), GET TOOTH. 
+From start go one screen north up the beach, `GET RING`, travel to Lolotte's Castle Cell, `KISS ROGER`, `LOOK HOLE` (optional), `GET TOOTH`. 
 
 
 
 ## Sonny Bonds:
 
-LOOK UNDER BED in the Haunted house master bedroom to get the hairpin. USE HAIRPIN on the 1st floor door in Genesta's Castle. Stand next to the goon's desk and LOOK DESK to get the computer passwords. USE COMPUTER, PRESS BUTTON, CD WORK, CD SURVEILLANCE, SECRET, then read the file for SONNY BONDS.
+`LOOK UNDER BED` in the Haunted house master bedroom to get the hairpin. `USE HAIRPIN` on the 1st floor door just inside Genesta's Castle. Stand next to the goon's desk and `LOOK DESK` to get the computer passwords. `USE COMPUTER`, PRESS BUTTON, CD WORK, CD SURVEILLANCE, SECRET, then read the file for SONNY BONDS.
 
 Travel to the bridge, GET BALL, go north to the pond, THROW BALL, GET FROG, KISS FROG, go to the waterfall, with tooth in inventory WEAR CROWN, enter Marie's house, TALK MAN, choose 'Deceive', GET CASE.
 
