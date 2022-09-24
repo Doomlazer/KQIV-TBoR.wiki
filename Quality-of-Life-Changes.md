@@ -12,11 +12,11 @@ Reduced shark attack frequency.
 
 Increased whale encounter frequency. 
 
-Optionally GET BALL instead of LOOK UNDER BRIDGE.
+Can now type GET BALL instead of LOOK UNDER BRIDGE for the gold ball.
 
 Cave Troll chance per room reduced from 50% to 30%.
 
-LIFT LATCH without the painting's approval.
+LIFT LATCH without looking at the painting first.
 
 After riding the dolphin, it only waits for 2 seconds instead of 4 before Rosella regains control.
 
