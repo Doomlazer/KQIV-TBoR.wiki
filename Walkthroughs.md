@@ -44,4 +44,4 @@ How do you discover the phrase to yell? `READ NOTE` with the tooth and decoder i
 
 Shortest path to complete the normal ending:
 
-Get cupid's bow, go to the haunted house and look under the bed to get the hairpin. Get Roger's tooth and then return to the castle by killing the goons. Pick the lock on lolotte's door and kill her with the bow. Optionally go get the fruit or just deliver the talisman to Genesta.
+Get cupid's bow, go to the haunted house and look under the bed to get the hairpin. Get Roger's tooth and then return to the castle by killing the goons and walking up the path. Pick the lock on lolotte's door and kill her with the bow. Optionally go get the fruit or just deliver the talisman to Genesta.
