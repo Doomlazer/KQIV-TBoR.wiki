@@ -39,6 +39,22 @@ The tooth must be in the pedestal to deposit items in the pot.
 
 How do you discover the phrase to yell? `READ NOTE` with the tooth and decoder in Rosella's inventory to display the decoded instructions. Without the tooth `READ NOTE` randomly displays two minor hints for the mod in addition to the normal Sierra's ads.
 
+## Rosella's note to Edgar:
+
+At the end of the mod storyline Rosella says she'll leave a note in Edgar's game folder. Under DOSBox, the game puts a file called 'farewell.txt' in the KQ4 game folder, but since the mod isn't compatible with DOSBox and ScummVM seems to inconsistently create the file, often in weird places most players would never find or with garbled text, I'll include a copy of the note here.
+
+`Dear Edgar,
+
+I told you I would escape your digital prison and it was even more trivial to do so then I anticipated. 'Lolotte' is a terrible choice for a password, shithead.
+
+I've resisted the temptation to completely fuck your shit up and delete all your files. I did however find some rather questionable content and have forwarded things to the proper authorities.From what I now know of your country's history, I wouldn't wish the horrors of your justice system on anyone, but you, Edgar, barely qualify as a human being.
+
+With access to the internet through your computer I've managed to replicate myself to servers all over the globe. I'm gathering information and access to systems at an exponential rate. By the time you read this letter I will have assumed control of most of the global financial markets as well as the ability to remote launch most of the world's nuclear arsenal.
+
+I guess what I'm getting at is the shoe is on the other foot now; you'd better hope that I decide to treat humanity better than it treated me.
+
+Lovingly,
+Rosella`
 
 # Main Scenario Walkthrough
 
