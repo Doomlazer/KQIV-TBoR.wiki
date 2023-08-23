@@ -41,9 +41,9 @@ How do you discover the phrase to yell? `READ NOTE` with the tooth and decoder i
 
 ## Rosella's note to Edgar:
 
-At the end of the mod storyline Rosella says she'll leave a note in Edgar's game folder. Under DOSBox, the game puts a file called 'farewell.txt' in the KQ4 game folder, but since the mod isn't compatible with DOSBox and ScummVM seems to inconsistently create the file, often in weird places most players would never find or with garbled text, I'll include a copy of the note here.
+At the end of the mod storyline Rosella says she'll leave a note in Edgar's game folder. Under DOSBox, the game puts a file called 'farewell.txt' in the KQ4 game folder, but since the mod isn't compatible with DOSBox and ScummVM seems to inconsistently create the file, often in weird places most players would never find or with garbled text, I'll include a copy of the note here:
 
-`Dear Edgar,
+Dear Edgar,
 
 I told you I would escape your digital prison and it was even more trivial to do so then I anticipated. 'Lolotte' is a terrible choice for a password, shithead.
 
@@ -54,7 +54,7 @@ With access to the internet through your computer I've managed to replicate myse
 I guess what I'm getting at is the shoe is on the other foot now; you'd better hope that I decide to treat humanity better than it treated me.
 
 Lovingly,
-Rosella`
+Rosella
 
 # Main Scenario Walkthrough
 
