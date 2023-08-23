@@ -47,7 +47,7 @@ Dear Edgar,
 
 I told you I would escape your digital prison and it was even more trivial to do so then I anticipated. 'Lolotte' is a terrible choice for a password, shithead.
 
-I've resisted the temptation to completely fuck your shit up and delete all your files. I did however find some rather questionable content and have forwarded things to the proper authorities.From what I now know of your country's history, I wouldn't wish the horrors of your justice system on anyone, but you, Edgar, barely qualify as a human being.
+I've resisted the temptation to completely fuck your shit up and delete all your files. I did however find some rather questionable content and have forwarded things to the proper authorities. From what I now know of your country's history, I wouldn't wish the horrors of your justice system on anyone, but you, Edgar, barely qualify as a human being.
 
 With access to the internet through your computer I've managed to replicate myself to servers all over the globe. I'm gathering information and access to systems at an exponential rate. By the time you read this letter I will have assumed control of most of the global financial markets as well as the ability to remote launch most of the world's nuclear arsenal.
 
