@@ -1,3 +1,5 @@
+Bypass copy protection with "bobalu", "wave anchor" or "marble" as you could in various early versions of KQ4. 
+
 Whale's tongue is trivial to climb. 
 
 Most stairs will no longer kill you. You can still die from the ocean cliff and in the organ room if approaching the steps from the right-hand side.
