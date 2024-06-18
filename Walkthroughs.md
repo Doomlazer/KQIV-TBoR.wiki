@@ -22,12 +22,16 @@ Travel to the bridge, `GET BALL`, go north to the pond, `THROW BALL`, `GET FROG`
 
 At the start of each game, a number between 1 and 3 is randomly chosen which places the Condom in two different bedrooms. The inventory item exists in both rooms simultaneously until picked up, then it disappears from the other room as well. The three possible locations are: [Fisherman's shack, Haunted House master bedroom], [Dwarves' bedroom, Lolotte's bedroom], [Ogre bedroom, Edgar's bedroom]. Locate and `GET CONDOM`.
 
-With the Tooth in inventory, travel to Genesta's room where Larry is, `GIVE CONDOM`, `KISS LARRY`.
+With the Tooth in inventory, travel to Genesta's room where Larry is, `GIVE CONDOM`, `KISS LARRY`. You will also need the hairpin, so `LOOK UNDER BED` before leaving Genesta's room to get it.
 
 
 ## Fisherman's Wife:
 
 `GET SHOVEL` from inside the haunted house. At anytime before giving the Fisherman's the diamond pouch, `SHOW BREASTS` while inside his shanty, leave and walk a few screens away, travel behind the Fisherman's shack and `DIG GRAVE`, `GET SKULL`. 
+
+## Talisman:
+
+You will need Genesta's amulet to fully complete the mod ending, but most of Lolotte's missions can be skipped. Be sure to first steal the bow from Cupid. Then travel back to lolotte's castle and use the hairpin on her bedroom door. Kill lolotte and `TAKE AMULET`. 
 
 
 
