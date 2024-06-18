@@ -37,7 +37,7 @@ You will need Genesta's amulet to fully complete the mod ending, but most of Lol
 
 ## END GAME: 
 
-Behind the kitchen in the Haunted House is a room with a pedestal (if you have the tooth in Inv.), `PUT TOOTH` near the pedestal, walk to the pot in the room, `PUT MONEY IN POT`, `PUT LOVE`, `PUT DEATH`, `YELL SRP3`, `KILL SELF`.
+Behind the kitchen in the Haunted House is a room with a pedestal (if you have the tooth in Inv.), `PUT TOOTH` near the pedestal, walk to the pot in the room, `PUT MONEY IN POT`, `PUT LOVE`, `PUT DEATH`, `YELL SRP3`, `USE AMULET`.
 
 The tooth must be in the pedestal to deposit items in the pot.
 
